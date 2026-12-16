@@ -1,0 +1,88 @@
+:root {
+  --yellow: #ffd666;
+  --pink: #ff9fb8;
+  --blue: #6f97ee;
+  --bg: #f5efe2;
+  --surface: #fbf7ee;
+  --ink: #2b2a33;
+  --muted: #625c52;
+  --line: #e0d6c2;
+  --accent: #3a55a8;
+  --on-accent: #fff;
+  --l1: #f4d27a;
+  --l2: #eeaab4;
+  --l3: #a3b9e3;
+  --l4: #94c7b6;
+  --l5: #c3b0de;
+  --l6: #e99c8c;
+  --l7: #384f80;
+}
+:root[data-theme="dark"] {
+  --bg: #0f1621;
+  --surface: #172131;
+  --ink: #e8edf4;
+  --muted: #9fadc0;
+  --line: #2b394d;
+  --accent: #8ea9ff;
+  --on-accent: #0f1621;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 72px;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    400 16px/1.65 "IBM Plex Sans",
+    system-ui,
+    sans-serif;
+}
+h1,
+h2,
+h3 {
+  font-family: "Bricolage Grotesque", "IBM Plex Sans", sans-serif;
+  line-height: 1.12;
+  margin: 0;
+}
+a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+p {
+  margin: 0;
+}
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+.wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+section.block h2::after {
+  content: "";
+  display: block;
+  width: 72px;
+  height: 6px;
+  margin-top: 10px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--yellow) 33%, var(--pink) 33% 66%, var(--blue) 66%);
+}

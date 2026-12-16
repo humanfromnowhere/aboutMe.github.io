@@ -1,0 +1,63 @@
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+.filters button {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 20px;
+  padding: 5px 15px;
+}
+.filters button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--bg);
+  border-color: var(--ink);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 16px;
+}
+.card {
+  grid-column: span 2;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.card.big {
+  grid-column: span 3;
+}
+.card h3 {
+  font-size: 21px;
+}
+.card .kind {
+  color: var(--muted);
+  font-size: 14px;
+}
+.card .foot {
+  margin-top: auto;
+  padding-top: 6px;
+  font-size: 15px;
+}
+.grid.filtered .card {
+  grid-column: span 3;
+}
+@media (max-width: 860px) {
+  .card,
+  .card.big,
+  .grid.filtered .card {
+    grid-column: span 6;
+  }
+}
+.card.software {
+  border-top: 5px solid var(--blue);
+}
+.card.games {
+  border-top: 5px solid var(--pink);
+}

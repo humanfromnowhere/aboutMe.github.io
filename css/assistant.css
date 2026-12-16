@@ -1,0 +1,94 @@
+#assistantToggle {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 10;
+}
+
+#assistant {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  width: min(380px, calc(100vw - 32px));
+  height: min(560px, calc(100dvh - 32px));
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgb(0 0 0 / 0.25);
+}
+
+#assistantToggle[hidden],
+#assistant[hidden] {
+  display: none;
+}
+
+.assistant-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.assistant-head h2 {
+  font-size: 18px;
+}
+
+#assistantClose,
+#assistantQuestions button {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg);
+  padding: 4px 10px;
+}
+
+#assistantLog {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+}
+
+#assistantLog p {
+  max-width: 90%;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+#assistantLog .answer {
+  align-self: flex-start;
+  background: var(--bg);
+}
+
+#assistantLog .question {
+  align-self: flex-end;
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+#assistantQuestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-height: 40%;
+  overflow-y: auto;
+  padding: 12px 16px;
+  border-top: 1px solid var(--line);
+}
+
+#assistantQuestions button {
+  font-size: 14px;
+  text-align: left;
+}
+
+/* Keeps the floating button from covering the footer. */
+footer {
+  padding-bottom: 88px;
+}

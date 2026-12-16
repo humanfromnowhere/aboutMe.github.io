@@ -1,0 +1,20 @@
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-top: 20px;
+}
+.mail {
+  font:
+    500 clamp(22px, 4vw, 38px) "Bricolage Grotesque",
+    sans-serif;
+  user-select: all;
+  overflow-wrap: anywhere;
+}
+footer {
+  padding: 24px 0 40px;
+  color: var(--muted);
+  font-size: 14px;
+  border-top: 1px solid var(--line);
+}

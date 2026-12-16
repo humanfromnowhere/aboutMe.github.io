@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dilge Nisa Üstüntaş, Bilgisayar Mühendisi</title>
+    <meta
+      name="claude:search"
+      content="A personal CV website for a computer engineer, in Turkish and English. Visitors explore skills as layers of a system stack, filter projects, open experience entries and switch between light and dark themes. Also a portfolio or resume page."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/experience.css" />
+    <link rel="stylesheet" href="css/projects.css" />
+    <link rel="stylesheet" href="css/education.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+    <link rel="stylesheet" href="css/assistant.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <a class="brand" href="#top">Dilge Nisa Üstüntaş</a>
+        <nav id="nav"></nav>
+        <button class="tool" id="lang"></button><button class="tool" id="theme"></button>
+      </div>
+    </header>
+    <main class="wrap" id="top">
+      <section class="hero">
+        <div id="intro"></div>
+        <div>
+          <h2 class="stack-title" id="stackTitle"></h2>
+          <p class="hint" id="stackHint"></p>
+          <div id="layers"></div>
+          <div class="detail" id="detail" aria-live="polite"></div>
+        </div>
+      </section>
+      <section class="block" id="experience">
+        <h2></h2>
+        <div id="jobs"></div>
+      </section>
+      <section class="block" id="projects">
+        <h2></h2>
+        <div class="filters" id="filters"></div>
+        <div class="grid" id="cards"></div>
+      </section>
+      <section class="block" id="education">
+        <h2></h2>
+        <div class="cols" id="edu"></div>
+      </section>
+      <section class="block" id="contact">
+        <h2></h2>
+        <div id="reach"></div>
+      </section>
+      <footer>Dilge Nisa Üstüntaş, Ankara</footer>
+    </main>
+    <button
+      type="button"
+      class="btn main"
+      id="assistantToggle"
+      aria-expanded="false"
+      aria-controls="assistant"
+    ></button>
+    <aside id="assistant" aria-labelledby="assistantTitle" hidden>
+      <div class="assistant-head">
+        <h2 id="assistantTitle"></h2>
+        <button type="button" id="assistantClose"></button>
+      </div>
+      <div id="assistantLog" aria-live="polite"></div>
+      <div id="assistantQuestions"></div>
+    </aside>
+    <script src="js/i18n/tr.js"></script>
+    <script src="js/i18n/en.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/assistant.js"></script>
+  </body>
+</html>
